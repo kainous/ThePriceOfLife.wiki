@@ -2,6 +2,7 @@
 Philosophy
 >  The investigation of what we should do, what we can know, how we know, and how to provide clear reasoning behind each claim. It comes from the ancient Greek φιλοσοφία meaning "lover of wisdom"
 
+As much as we intend to build up, we intend to tear down.
 
 # Critical Thinking and Logical Reasoning
 
