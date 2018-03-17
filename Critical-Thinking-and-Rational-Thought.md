@@ -15,9 +15,9 @@ So, for the philosophy of rational thinking, we will start by defining the follo
   <dt>Truth-value</dt>
   <dd>A valuation of certainty or confidence, usually given values true and false, but it rare cases, may also be assigned values such as unknown, or mostly true</dd>
   <dt>Statement</dt>
-  <dd>A sentence that has a truth value</dd>
+  <dd>A sentence that has a truth value. For instance, "The light is red" is a statement.  Questions like "Do all Pokémon have multiple forms?" are not statements either. However, a statement may answer such a question. A command, like "Close the door" is also not a statement.</dd>
   <dt>Argument</dt>
-  <dd>Series of statements intended to promote a claim, with one or more premise, and one conclusion</dd>
+  <dd>Series of statements intended to promote a claim, with one or more premise, and one conclusion. For instance, "Victor was tired, and I cannot find him; therefore he went home". The two premises are that "Victor was tired" and "I cannot find him" lead to the conclusion that "Victor went home".</dd>
   <dt>Premise</dt>
   <dd>A starting statement; one that is assumed to be true for the argument to be valid. A premise may be a definition, or an assumption
   <dt>Conclusion</dt>
