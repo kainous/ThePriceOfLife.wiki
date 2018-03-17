@@ -5,7 +5,7 @@ If it has not been clear, words differ based on context. There are words that wi
 meaning when speaking scientifically, another meaning when speaking philosophically, and yet other meanings when used in natural speech. It
 is important to understand the distinctions when they are presented; otherwise, what is being said can be diluted.
 
-All fields of study that have followed from philosophy are very interested in being in agreement with the terminology being used. In this way, we define things as best we can, so that when we use the word, we know which meaning we intend.
+All fields of study that came out of philosophy, have a vested interest in keeping agreement of the terminology being used. In this way, we define things as best we can, so that when we use the word, we know which meaning we intend.
 
 Many times, the definitions must be circular, in that one word may use another in the definition, and the other word may use the first in the definition. This is because when dealing with definitions of concepts that are nearly primitive, or first principals, the concepts are usually intertwined anyway.
 
